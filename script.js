@@ -16,4 +16,4 @@ if (contactForm) {
 
 // Welcome message in browser console
 
-console.log("Welcome to Ouma Portfolio!");
+console.log("Welcome to Chrispine Portfolio!");
